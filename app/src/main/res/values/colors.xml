@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="board_bg">#DCE3ED</color>
+    <color name="dock_bg">#FFFFFF</color>
+    <color name="dock_border">#DCE4EF</color>
+    <color name="primary_blue">#2563EB</color>
+    <color name="primary_blue_dark">#1D4ED8</color>
+    <color name="primary_blue_soft">#EDF4FF</color>
+    <color name="ink_dark">#34445A</color>
+    <color name="ink_title">#182538</color>
+    <color name="ink_muted">#64748B</color>
+    <color name="danger_red">#DC2626</color>
+    <color name="danger_soft">#FFF5F5</color>
+    <color name="lock_orange">#C2410C</color>
+    <color name="lock_orange_soft">#FFEDD5</color>
+    <color name="green_ok">#13834B</color>
+    <color name="green_soft">#E8F9EF</color>
+    <color name="surface_soft">#F8FAFC</color>
+</resources>
